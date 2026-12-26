@@ -34,7 +34,17 @@ Most Rust app lists are built for developers. RustyStore is built for everyone: 
 5. Chinese and English entries stay in sync.
 6. Paid promotion is labeled Sponsored. It buys exposure only, never Rust proof, never an Editor's Pick, never a changed verdict.
 
-Suggest an app: [support@aivaultpro.com](mailto:support@aivaultpro.com) or post in [r/RustyStore](https://www.reddit.com/r/RustyStore/) with your `Cargo.toml` or official Rust statement.
+## Add your app (self-submission)
+
+Built a Rust app? Add it yourself with a pull request — a few lines of TOML:
+
+1. Copy `data/apps/_template.toml` to `data/apps/<your-app>.toml` and fill it in (name, repo, official download, one plain-language sentence in English and Chinese, what it replaces, price).
+2. Open a pull request. CI checks the fields, that the repo has a `Cargo.toml` (or an official Rust statement), and that links work.
+3. A maintainer gives it a quick look, then it goes live in Chinese and English. Listing is free; paid promotion, when it exists, is labeled Sponsored and never buys a verdict.
+
+No GitHub? Suggest an app: [support@aivaultpro.com](mailto:support@aivaultpro.com) or post in [r/RustyStore](https://www.reddit.com/r/RustyStore/) with your `Cargo.toml` or official Rust statement.
+
+Machine-readable catalog: https://rustystore.aivaultpro.com/data/apps.json (all apps + alternatives map, free to cite with a link back).
 
 ## Repository layout
 
