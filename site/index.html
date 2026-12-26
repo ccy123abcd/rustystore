@@ -415,6 +415,7 @@
       .card{cursor:pointer}
       .card .desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
       .card.expanded .desc{-webkit-line-clamp:unset;overflow:visible}
+      .replaces{margin:0;font-size:13px;font-weight:650;color:var(--accent)}
       .price-note{display:none;margin:0;font-size:13px;font-weight:650;color:var(--ink);
         background:var(--surface2);border-radius:10px;padding:8px 11px}
       .card.expanded .price-note{display:block}
@@ -527,7 +528,7 @@
         <div class="search-row">
           <label class="search">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <input id="q" type="search" placeholder="想替代什么软件？试试 TeamViewer、Notion、Spotify…" aria-label="搜索应用或想替代的软件" />
+            <input id="q" type="search" placeholder="搜软件名，或想替代的旧软件：TeamViewer、Notion、Spotify…" aria-label="搜索应用或想替代的软件" />
           </label>
           <div class="seg" id="segMethod" role="group" aria-label="安装方式">
             <button type="button" data-method="all" aria-pressed="true">全部</button>
@@ -541,7 +542,6 @@
             <button type="button" data-price="paid" aria-pressed="false">付费</button>
           </div>
         </div>
-        <div class="alt-row" aria-label="替代搜索"><span class="alt-label">想替代：</span><button type="button" class="alt-chip" data-alt="TeamViewer">TeamViewer</button><button type="button" class="alt-chip" data-alt="Notion">Notion</button><button type="button" class="alt-chip" data-alt="Spotify">Spotify</button><button type="button" class="alt-chip alt-extra" data-alt="VS Code">VS Code</button><button type="button" class="alt-chip alt-extra" data-alt="IDM">IDM</button><button type="button" class="alt-chip alt-extra" data-alt="Photoshop">Photoshop</button><button type="button" class="alt-chip alt-extra" data-alt="Word">Word</button><button type="button" class="alt-chip alt-extra" data-alt="PDF">PDF</button><button type="button" class="alt-chip alt-extra" data-alt="Loom">Loom</button><button type="button" class="alt-chip alt-extra" data-alt="Bitwarden">Bitwarden</button><button type="button" class="alt-chip alt-extra" data-alt="Postman">Postman</button><button type="button" class="alt-chip alt-extra" data-alt="资源管理器">资源管理器</button><button type="button" class="alt-more" id="altMore" aria-expanded="false">展开 ▾</button></div>
         <p class="result-line" id="resultLine" aria-live="polite"></p>
       </div>
 
@@ -731,6 +731,7 @@
       var APPS = [
         {
                 "name": "RustyWallpaper",
+                "replaces": ["Wallpaper Engine", "动态壁纸"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:30",
                 "hue": 280,
@@ -750,6 +751,7 @@
         },
         {
                 "name": "Bing Daily Wallpaper Library",
+                "replaces": ["Bing Wallpaper", "必应壁纸"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:29",
                 "hue": 200,
@@ -771,6 +773,7 @@
         },
         {
                 "name": "ZeroConverter",
+                "replaces": ["File Converter", "格式工厂"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:28",
                 "hue": 150,
@@ -791,6 +794,7 @@
         },
         {
                 "name": "Lode",
+                "replaces": ["OBSidian"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:27",
                 "hue": 90,
@@ -835,6 +839,7 @@
         },
         {
                 "name": "DWALL",
+                "replaces": ["Windynamicdesktop", "Wallpaper Engine", "Auto Dark Mode"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:25",
                 "hue": 40,
@@ -855,6 +860,7 @@
         },
         {
                 "name": "PC Aquarium",
+                "replaces": ["动态壁纸"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:24",
                 "hue": 190,
@@ -876,6 +882,7 @@
         },
         {
                 "name": "Capter",
+                "replaces": ["Screenshot", "Snipaste", "截图"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:23",
                 "hue": 320,
@@ -897,6 +904,7 @@
         },
         {
                 "name": "Ropy",
+                "replaces": ["Clipboard", "Ditto", "Maccy", "Copyq"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:22",
                 "hue": 120,
@@ -918,6 +926,7 @@
         },
         {
                 "name": "vPaste",
+                "replaces": ["Clipboard", "Ditto", "Copyq", "剪贴板"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:21",
                 "hue": 230,
@@ -939,6 +948,7 @@
         },
         {
                 "name": "Obscura",
+                "replaces": ["Headless Chrome", "Playwright", "Puppeteer", "Chromium"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:04",
                 "hue": 265,
@@ -961,6 +971,7 @@
         },
         {
                 "name": "Worktrunk",
+                "replaces": ["Git Worktree"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:03",
                 "hue": 110,
@@ -983,6 +994,7 @@
         },
         {
                 "name": "OpenShell",
+                "replaces": ["Sandbox", "E2B", "沙箱"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:02",
                 "hue": 200,
@@ -1005,6 +1017,7 @@
         },
         {
                 "name": "esp32sim",
+                "replaces": ["Wokwi", "Esp32", "Qemu", "开发板"],
                 "cat": "latest",
                 "listedAt": "2026-12-26T06:01",
                 "hue": 15,
@@ -1027,6 +1040,7 @@
         },
         {
                   "name": "花笺 Floral Notepaper",
+                "replaces": ["Sticky Notes", "Notepaper", "花笺", "便签"],
                   "cat": "latest",
                   "listedAt": "2026-12-26T06:00",
                   "hue": 330,
@@ -1048,6 +1062,7 @@
         },
         {
                   "name": "清风输入法 WindInput",
+                "replaces": ["Sogou", "百度输入法", "Wubi", "IME"],
                   "cat": "latest",
                   "listedAt": "2026-12-26T05:59",
                   "hue": 160,
@@ -1070,6 +1085,7 @@
         },
         {
                   "name": "NectarLink",
+                "replaces": ["Kde Connect", "Phone Link", "Localsend"],
                   "cat": "latest",
                   "listedAt": "2026-12-25T22:40",
                   "hue": 150,
@@ -1093,6 +1109,7 @@
         },
         {
                   "name": "Oink",
+                "replaces": ["Deskflow", "Synergy", "Barrier"],
                   "cat": "latest",
                   "listedAt": "2026-12-25T22:39",
                   "hue": 340,
@@ -1114,6 +1131,7 @@
         },
         {
                   "name": "Numbat",
+                "replaces": ["Qalculate", "Gnu Units"],
                   "cat": "latest",
                   "listedAt": "2026-12-25T22:38",
                   "hue": 96,
@@ -1200,6 +1218,7 @@
         },
         {
           "name": "Zed",
+                "replaces": ["Visual Studio Code", "VS Code", "Vscode"],
           "cat": "dev",
           "hue": 0,
           "mono": "Ze",
@@ -1220,6 +1239,7 @@
         },
         {
           "name": "Lapce",
+                "replaces": ["Visual Studio Code", "VS Code", "Vscode"],
           "cat": "dev",
           "hue": 47,
           "mono": "La",
@@ -1380,6 +1400,7 @@
         },
         {
           "name": "Just",
+                "replaces": ["Make"],
           "cat": "dev",
           "hue": 63,
           "mono": "Ju",
@@ -1420,6 +1441,7 @@
         },
         {
           "name": "ATAC",
+                "replaces": ["Postman"],
           "cat": "dev",
           "hue": 157,
           "mono": "AT",
@@ -1520,6 +1542,7 @@
         },
         {
           "name": "RustDesk",
+                "replaces": ["Teamviewer", "Anydesk", "远程桌面"],
           "cat": "daily",
           "hue": 32,
           "mono": "Ru",
@@ -1722,6 +1745,7 @@
         },
         {
           "name": "Argus",
+                "replaces": ["Task Manager", "任务管理器"],
           "cat": "sys",
           "hue": 142,
           "mono": "Ar",
@@ -1742,6 +1766,7 @@
         },
         {
           "name": "MangoDisk",
+                "replaces": ["Ccleaner", "清理"],
           "cat": "files",
           "hue": 189,
           "mono": "Ma",
@@ -1761,6 +1786,7 @@
         },
         {
           "name": "LightC",
+                "replaces": ["Ccleaner", "清理"],
           "cat": "files",
           "hue": 95,
           "mono": "Li",
@@ -1796,6 +1822,7 @@
         },
         {
           "name": "procs",
+                "replaces": ["Ps Aux", "Htop"],
           "cat": "sys",
           "hue": 283,
           "mono": "pr",
@@ -1816,6 +1843,7 @@
         },
         {
           "name": "bottom (btm)",
+                "replaces": ["Task Manager", "任务管理器", "Htop"],
           "cat": "sys",
           "hue": 330,
           "mono": "bo",
@@ -1836,6 +1864,7 @@
         },
         {
           "name": "eza",
+                "replaces": ["LS"],
           "cat": "files",
           "hue": 17,
           "mono": "ez",
@@ -1855,6 +1884,7 @@
         },
         {
           "name": "fd",
+                "replaces": ["Everything", "Find"],
           "cat": "files",
           "hue": 64,
           "mono": "fd",
@@ -1874,6 +1904,7 @@
         },
         {
           "name": "ripgrep (rg)",
+                "replaces": ["Grep"],
           "cat": "files",
           "hue": 111,
           "mono": "ri",
@@ -1893,6 +1924,7 @@
         },
         {
           "name": "bat",
+                "replaces": ["CAT"],
           "cat": "files",
           "hue": 158,
           "mono": "ba",
@@ -1990,6 +2022,7 @@
         },
         {
           "name": "broot",
+                "replaces": ["Everything"],
           "cat": "files",
           "hue": 33,
           "mono": "br",
@@ -2028,6 +2061,7 @@
         },
         {
           "name": "Mister Download Manager",
+                "replaces": ["Internet Download Manager", "IDM"],
           "cat": "download",
           "hue": 127,
           "mono": "Mi",
@@ -2049,6 +2083,7 @@
         },
         {
           "name": "DownloadCraft",
+                "replaces": ["Internet Download Manager", "IDM"],
           "cat": "download",
           "hue": 174,
           "mono": "Do",
@@ -2108,6 +2143,7 @@
         },
         {
           "name": "cotp",
+                "replaces": ["1Password"],
           "cat": "files",
           "hue": 315,
           "mono": "co",
@@ -2128,6 +2164,7 @@
         },
         {
           "name": "Yazi",
+                "replaces": ["Everything", "Explorer"],
           "cat": "files",
           "hue": 2,
           "mono": "Ya",
@@ -2169,6 +2206,7 @@
         },
         {
           "name": "Rustify",
+                "replaces": ["Spotify"],
           "cat": "media",
           "hue": 96,
           "mono": "Ru",
@@ -2227,6 +2265,7 @@
         },
         {
           "name": "Cap",
+                "replaces": ["Loom", "OBS", "录屏"],
           "cat": "media",
           "hue": 237,
           "mono": "Ca",
@@ -2265,6 +2304,7 @@
         },
         {
           "name": "Koru",
+                "replaces": ["OBSidian"],
           "cat": "sys",
           "hue": 331,
           "mono": "Ko",
@@ -2569,6 +2609,7 @@
         },
         {
           "name": "sd",
+                "replaces": ["SED"],
           "cat": "files",
           "hue": 3,
           "mono": "sd",
@@ -2589,6 +2630,7 @@
         },
         {
           "name": "xh",
+                "replaces": ["Curl"],
           "cat": "dev",
           "hue": 50,
           "mono": "xh",
@@ -2669,6 +2711,7 @@
         },
         {
           "name": "Patina",
+                "replaces": ["VLC"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 200,
@@ -2687,6 +2730,7 @@
         },
         {
           "name": "PhotoCraft",
+                "replaces": ["Photoshop", "PS"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 200,
@@ -2705,6 +2749,7 @@
         },
         {
           "name": "PdfCraft",
+                "replaces": ["Acrobat", "PDF"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 200,
@@ -2723,6 +2768,7 @@
         },
         {
           "name": "FilmCraft",
+                "replaces": ["Final Cut", "Premiere", "剪映"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 200,
@@ -2741,6 +2787,7 @@
         },
         {
           "name": "WordCraft",
+                "replaces": ["Microsoft Word"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 200,
@@ -2759,6 +2806,7 @@
         },
         {
           "name": "Arke",
+                "replaces": ["Windows Explorer", "资源管理器"],
           "cat": "files",
           "hue": 200,
           "mono": "Ar",
@@ -2776,6 +2824,7 @@
         },
         {
           "name": "RustyFiles",
+                "replaces": ["Windows Explorer", "资源管理器"],
           "cat": "files",
           "hue": 200,
           "mono": "Rf",
@@ -2848,6 +2897,7 @@
         },
         {
           "name": "Concat",
+                "replaces": ["Final Cut", "Premiere", "剪映"],
           "cat": "media",
           "hue": 228,
           "mono": "C",
@@ -2902,6 +2952,7 @@
         },
         {
           "name": "Prism Download Manager",
+                "replaces": ["Internet Download Manager", "IDM"],
           "cat": "download",
           "hue": 339,
           "mono": "Pd",
@@ -2920,6 +2971,7 @@
         },
         {
           "name": "Winc",
+                "replaces": ["Visual Studio Code", "VS Code", "Vscode"],
           "cat": "dev",
           "hue": 16,
           "mono": "W",
@@ -2938,6 +2990,7 @@
         },
         {
           "name": "Flectar Mail",
+                "replaces": ["Outlook", "Gmail"],
           "cat": "daily",
           "hue": 53,
           "mono": "Fm",
@@ -2957,6 +3010,7 @@
         },
         {
           "name": "Rusty Teams",
+                "replaces": ["Microsoft Teams"],
           "cat": "daily",
           "hue": 90,
           "mono": "Rt",
@@ -2995,6 +3049,7 @@
         },
         {
           "name": "Readest",
+                "replaces": ["Kindle", "微信读书"],
           "cat": "media",
           "hue": 164,
           "mono": "R",
@@ -3015,6 +3070,7 @@
         },
         {
           "name": "Graphite",
+                "replaces": ["Photoshop", "PS"],
           "cat": "media",
           "hue": 201,
           "mono": "G",
@@ -3033,6 +3089,7 @@
         },
         {
           "name": "RapidRAW",
+                "replaces": ["Photoshop"],
           "cat": "media",
           "hue": 238,
           "mono": "R",
@@ -3051,6 +3108,7 @@
         },
         {
           "name": "Oculante",
+                "replaces": ["Photoshop"],
           "cat": "media",
           "hue": 275,
           "mono": "O",
@@ -3069,6 +3127,7 @@
         },
         {
           "name": "ncspot",
+                "replaces": ["Spotify"],
           "cat": "media",
           "hue": 312,
           "mono": "N",
@@ -3087,6 +3146,7 @@
         },
         {
           "name": "spotify-player",
+                "replaces": ["Spotify"],
           "cat": "media",
           "hue": 349,
           "mono": "Sp",
@@ -3159,6 +3219,7 @@
         },
         {
           "name": "Stump",
+                "replaces": ["Kindle"],
           "cat": "media",
           "hue": 137,
           "mono": "S",
@@ -3175,6 +3236,7 @@
         },
         {
           "name": "Kooha",
+                "replaces": ["OBS", "录屏"],
           "cat": "media",
           "hue": 174,
           "mono": "K",
@@ -3240,6 +3302,7 @@
         },
         {
           "name": "Spacedrive",
+                "replaces": ["Explorer"],
           "cat": "files",
           "hue": 322,
           "mono": "S",
@@ -3258,6 +3321,7 @@
         },
         {
           "name": "czkawka",
+                "replaces": ["Ccleaner", "清理"],
           "cat": "files",
           "hue": 359,
           "mono": "C",
@@ -3276,6 +3340,7 @@
         },
         {
           "name": "Xplorer",
+                "replaces": ["Windows Explorer", "资源管理器"],
           "cat": "files",
           "hue": 36,
           "mono": "X",
@@ -3346,6 +3411,7 @@
         },
         {
           "name": "ouch",
+                "replaces": ["Winrar", "7-Zip", "压缩"],
           "cat": "files",
           "hue": 184,
           "mono": "O",
@@ -3364,6 +3430,7 @@
         },
         {
           "name": "Flying Carpet",
+                "replaces": ["Airdrop"],
           "cat": "files",
           "hue": 221,
           "mono": "Fc",
@@ -3384,6 +3451,7 @@
         },
         {
           "name": "sendme",
+                "replaces": ["Airdrop", "Dropbox"],
           "cat": "files",
           "hue": 258,
           "mono": "S",
@@ -3402,6 +3470,7 @@
         },
         {
           "name": "ffsend",
+                "replaces": ["Airdrop", "Dropbox"],
           "cat": "files",
           "hue": 295,
           "mono": "F",
@@ -3420,6 +3489,7 @@
         },
         {
           "name": "rustic",
+                "replaces": ["Dropbox"],
           "cat": "files",
           "hue": 332,
           "mono": "R",
@@ -3438,6 +3508,7 @@
         },
         {
           "name": "AFFiNE",
+                "replaces": ["OBSidian", "Notion"],
           "cat": "daily",
           "hue": 9,
           "mono": "A",
@@ -3458,6 +3529,7 @@
         },
         {
           "name": "AppFlowy",
+                "replaces": ["OBSidian", "Notion"],
           "cat": "daily",
           "hue": 46,
           "mono": "A",
@@ -3478,6 +3550,7 @@
         },
         {
           "name": "Typst",
+                "replaces": ["Microsoft Word"],
           "cat": "daily",
           "hue": 83,
           "mono": "T",
@@ -3516,6 +3589,7 @@
         },
         {
           "name": "Vaultwarden",
+                "replaces": ["Bitwarden", "1Password"],
           "cat": "daily",
           "hue": 157,
           "mono": "V",
@@ -3626,6 +3700,7 @@
         },
         {
           "name": "bookokrat",
+                "replaces": ["Kindle", "微信读书", "PDF"],
           "cat": "daily",
           "hue": 19,
           "mono": "B",
@@ -3698,6 +3773,7 @@
         },
         {
           "name": "FluxDown",
+                "replaces": ["IDM"],
           "cat": "download",
           "hue": 167,
           "mono": "F",
@@ -3734,6 +3810,7 @@
         },
         {
           "name": "Hydra",
+                "replaces": ["IDM"],
           "cat": "download",
           "hue": 241,
           "mono": "H",
@@ -3945,6 +4022,7 @@
         },
         {
           "name": "Mission Center",
+                "replaces": ["Task Manager"],
           "cat": "sys",
           "hue": 325,
           "mono": "Mc",
@@ -4656,6 +4734,7 @@
         },
         {
           "name": "RSCode",
+                "replaces": ["Visual Studio Code", "VS Code", "Vscode"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 5,
@@ -4675,6 +4754,7 @@
         },
         {
           "name": "Clipy",
+                "replaces": ["Loom", "录屏"],
           "cat": "latest",
           "listedAt": "2026-12-18",
           "hue": 42,
@@ -4975,6 +5055,7 @@
         },
         {
           "name": "Hyperbox",
+                "replaces": ["Outlook", "Gmail"],
           "cat": "latest",
           "listedAt": "2026-12-24T00:00",
           "hue": 274,
@@ -4995,6 +5076,7 @@
         },
         {
           "name": "Darkline",
+                "replaces": ["Acrobat", "PDF"],
           "cat": "latest",
           "listedAt": "2026-12-24T00:00",
           "hue": 311,
@@ -5289,7 +5371,7 @@
             '<div class="sub">' + esc(app.sub) + '</div></div>' +
             '<div class="flags">' + flags + '</div>' +
           '</div>' +
-          '<p class="desc">' + esc(app.desc) + '</p>' +
+          '<p class="desc">' + esc(app.desc) + '</p>' + (app.replaces && app.replaces.length ? '<p class="replaces">可替代：' + esc(app.replaces.join('、')) + '</p>' : '') +
           '<p class="price-note">价格: ' + esc(PRICE_LABEL[app.price] || app.price) + (app.priceNote ? ' · ' + esc(app.priceNote) : '') + '</p>' +
           '<button type="button" class="expand-btn" data-expand="' + esc(app.name) + '" aria-expanded="' + isOpen + '">' + (isOpen ? '收起 ▴' : '展开详细介绍 ▾') + '</button>' +
           '<div class="tags"><span class="tag">' + esc(catName(app.cat)) + '</span>' + starTag + tags + '</div>' +
