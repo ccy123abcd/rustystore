@@ -29,7 +29,7 @@
     <meta property="og:description" content="普通人也能用的最好Rust软件：小、快、免费多，Windows必装精选，一键官方下载。" />
     <meta property="og:url" content="https://rustystore.aivaultpro.com/" />
     <link rel="canonical" href="https://rustystore.aivaultpro.com/" />
-    <meta name="description" content="普通人看得懂的最好Rust软件精选：最好用的免费软件、Windows必装软件，小快轻量不臃肿。216款按分类找，官方下载，由玄智秘库 AI Vault Pro 出品。" />
+    <meta name="description" content="普通人看得懂的最好Rust软件精选：最好用的免费软件、Windows必装软件，小快轻量不臃肿。220款按分类找，官方下载，由玄智秘库 AI Vault Pro 出品。" />
     <link rel="alternate" type="text/plain" title="llms.txt" href="https://rustystore.aivaultpro.com/llms.txt" />
     <script type="application/ld+json">
 {
@@ -59,7 +59,7 @@
    "@id": "https://rustystore.aivaultpro.com/#webpage",
    "url": "https://rustystore.aivaultpro.com/",
    "name": "RustyStore 普通人也能用的Rust软件",
-   "description": "普通人看得懂的最好Rust软件精选：216款，177款免费，Windows必装软件，官方下载，由玄智秘库 AI Vault Pro 出品。",
+   "description": "普通人看得懂的最好Rust软件精选：220款，181款免费，Windows必装软件，官方下载，由玄智秘库 AI Vault Pro 出品。",
    "inLanguage": "zh-CN",
    "isPartOf": {
     "@id": "https://rustystore.aivaultpro.com/#website"
@@ -123,7 +123,7 @@
      "name": "RustyStore 是什么？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "RustyStore 是普通人也能看懂的 Rust 软件精选目录，一共收录 216 款桌面应用和工具，其中 177 款免费、38 款含内购、1 款付费。按新品区、听歌看视频、文件管理器、日常效率、下载、系统工具、AI 专用、开发工具 8 类整理，每款都写清干什么用、为什么好、是否免费，并直达官方下载。"
+      "text": "RustyStore 是普通人也能看懂的 Rust 软件精选目录，一共收录 220 款桌面应用和工具，其中 181 款免费、38 款含内购、1 款付费。按新品区、听歌看视频、文件管理器、日常效率、下载、系统工具、AI 专用、开发工具 8 类整理，每款都写清干什么用、为什么好、是否免费，并直达官方下载。"
      }
     },
     {
@@ -653,7 +653,7 @@
         <h2>常见问题</h2>
         <p>普通人最常问的几件事，一次说清。</p>
         <div class="faq-grid">
-        <details><summary>RustyStore 是什么？</summary><p>RustyStore 是普通人也能看懂的 Rust 软件精选目录，一共收录 216 款桌面应用和工具，其中 177 款免费、38 款含内购、1 款付费。按新品区、听歌看视频、文件管理器、日常效率、下载、系统工具、AI 专用、开发工具 8 类整理，每款都写清干什么用、为什么好、是否免费，并直达官方下载。</p></details>
+        <details><summary>RustyStore 是什么？</summary><p>RustyStore 是普通人也能看懂的 Rust 软件精选目录，一共收录 220 款桌面应用和工具，其中 181 款免费、38 款含内购、1 款付费。按新品区、听歌看视频、文件管理器、日常效率、下载、系统工具、AI 专用、开发工具 8 类整理，每款都写清干什么用、为什么好、是否免费，并直达官方下载。</p></details>
         <details><summary>不懂编程，能用 Rust 软件吗？</summary><p>能。Rust 是这些软件背后的编程语言，你不用学。像文件管理器、下载器、任务管理器、播放器这类软件，下载安装后点开就能用，和普通 Windows 软件没有区别，只是通常更小、更快、更省内存。</p></details>
         <details><summary>为什么 Rust 软件通常又小又快？</summary><p>Rust 程序不用套一层浏览器、也不用带一个虚拟机，启动快、占用低，内存安全也更好，所以很多 Rust 桌面软件比同类 Electron 软件轻得多。具体快多少要看每款软件本身，本站会在介绍里说明，比较新的项目也会标注提醒。</p></details>
         <details><summary>Windows 必装软件，先装哪几款？</summary><p>先从日常最用得上的装起：文件管理器可以看 RustyFiles，下载器可以看 Mister Download Manager，任务管理器可以看 Argus，都是免费精选。再按需要去日常效率、听歌看视频分类里挑。不用一次装满，缺什么补什么。</p></details>
@@ -729,6 +729,94 @@
 
       /* cmd = 可复制的一键安装命令；无 cmd 的走官方下载。url 一律为项目官方页面。 */
       var APPS = [
+        {
+                "name": "Obscura",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:04",
+                "hue": 265,
+                "mono": "Ob",
+                "icon": "/icons/obscura.png",
+                "sub": "给AI和爬虫的无头浏览器（Rust核心）",
+                "desc": "给 AI 和爬虫用的无头浏览器，不用装 Chrome 就能打开网页、跑 JavaScript、截图、导出 PDF，内存只要约 30MB；原来用 Puppeteer / Playwright 驱动无头 Chrome 的脚本换个连接地址就能用，省内存、启动快。替代 Headless Chrome / Chromium。Rust 核心如实标注：核心引擎 Rust，含少量 JavaScript/Python 脚本，不是纯 Rust。本地引擎全开源免费，官方另有收费托管版 Obscura Cloud，不用托管不影响功能。",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "Rust核心",
+                        "新品"
+                ],
+                "url": "https://obscura.sh",
+                "stars": 44497,
+                "price": "free",
+                "priceNote": "免费开源 Apache-2.0（托管版收费）",
+                "new": true
+        },
+        {
+                "name": "Worktrunk",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:03",
+                "hue": 110,
+                "mono": "Wt",
+                "icon": "/icons/worktrunk.png",
+                "sub": "Git worktree像切分支一样简单",
+                "desc": "让 Git 的 worktree（同一仓库多开几个工作目录）用起来像切分支一样简单，一条命令按分支名新建、切换、合并、清理；同时让多个 AI 编程助手在不同目录并行干活、互不踩文件时特别省事，替代手敲一长串 git worktree 命令。纯 Rust 命令行工具。",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "命令行",
+                        "新品"
+                ],
+                "url": "https://worktrunk.dev",
+                "stars": 13143,
+                "price": "free",
+                "priceNote": "免费开源 MIT/Apache-2.0",
+                "new": true
+        },
+        {
+                "name": "OpenShell",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:02",
+                "hue": 200,
+                "mono": "OS",
+                "icon": "/icons/openshell.png",
+                "sub": "给AI助手的安全沙箱（Rust核心）",
+                "desc": "给 AI 助手用的安全沙箱：先写好规矩（能碰哪些文件、能上哪些网站、能用哪些命令），AI 就只能在规矩里干活，真实密钥它永远看不到，只在请求发往批准地址时才注入。适合让 Claude Code、Codex 这类助手无人值守跑任务，又怕它乱删文件、乱连网的场景，替代裸跑助手或自己拼容器权限。Rust 核心如实标注：运行时与 CLI 为 Rust，另含 Python/TypeScript 等多语言 SDK，不是纯 Rust。默认开启匿名遥测，可用环境变量关闭。",
+                "tags": [
+                        "Linux",
+                        "macOS",
+                        "Windows WSL2",
+                        "Rust核心",
+                        "新品"
+                ],
+                "url": "https://github.com/ai-openshell/openshell/releases",
+                "stars": 22769,
+                "price": "free",
+                "priceNote": "免费开源 Apache-2.0",
+                "new": true
+        },
+        {
+                "name": "esp32sim",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:01",
+                "hue": 15,
+                "mono": "e32",
+                "icon": "/icons/esp32sim.png",
+                "sub": "没开发板也能跑ESP32程序（Rust核心）",
+                "desc": "没有开发板也能跑 ESP32 程序的模拟器：把真实固件原样放进去，从芯片启动、bootloader 到 FreeRTOS 完整跑起来，屏幕、触摸、LED、声音、WiFi 都能模拟；浏览器打开就能试，适合学嵌入式、调试固件时替代真板子反复烧录。Rust 核心如实标注：核心 Rust 编译为 WebAssembly，浏览器界面含 JavaScript/HTML，不是纯 Rust。与 Espressif 无官方关系；ESP32-S3 较成熟，C3/C6/P4 等芯片支持仍是 draft/early。",
+                "tags": [
+                        "macOS",
+                        "Linux",
+                        "网页版",
+                        "Rust核心",
+                        "新品"
+                ],
+                "url": "https://mikroverk.github.io/esp32sim/",
+                "stars": 1495,
+                "price": "free",
+                "priceNote": "免费开源 MIT",
+                "new": true
+        },
         {
                   "name": "花笺 Floral Notepaper",
                   "cat": "latest",
@@ -4929,7 +5017,11 @@
         "synergy":["oink"], "barrier":["oink"], "deskflow":["oink"],
         "qalculate":["numbat"], "gnu units":["numbat"],
         "sticky notes":["花笺 floral notepaper"], "notepaper":["花笺 floral notepaper"], "花笺":["花笺 floral notepaper"], "便签":["花笺 floral notepaper"],
-        "sogou":["清风输入法 windinput"], "搜狗":["清风输入法 windinput"], "百度输入法":["清风输入法 windinput"], "输入法":["清风输入法 windinput"], "ime":["清风输入法 windinput"], "清风":["清风输入法 windinput"], "wubi":["清风输入法 windinput"], "五笔":["清风输入法 windinput"]
+        "sogou":["清风输入法 windinput"], "搜狗":["清风输入法 windinput"], "百度输入法":["清风输入法 windinput"], "输入法":["清风输入法 windinput"], "ime":["清风输入法 windinput"], "清风":["清风输入法 windinput"], "wubi":["清风输入法 windinput"], "五笔":["清风输入法 windinput"],
+        "headless chrome":["obscura"], "puppeteer":["obscura"], "playwright":["obscura"], "chromium":["obscura"],
+        "git worktree":["worktrunk"], "worktree":["worktrunk"],
+        "e2b":["openshell"], "sandbox":["openshell"], "沙箱":["openshell"],
+        "wokwi":["esp32sim"], "qemu":["esp32sim"], "esp32":["esp32sim"], "开发板":["esp32sim"]
       };
       function altNames(q){
         q = q.toLowerCase().trim();
