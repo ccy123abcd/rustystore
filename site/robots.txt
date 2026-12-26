@@ -25,4 +25,8 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+# AI assistants may read and cite the catalog and its JSON
+# Catalog JSON: https://rustystore.aivaultpro.com/data/apps.json
+# llms.txt: https://rustystore.aivaultpro.com/llms.txt
+
 Sitemap: https://rustystore.aivaultpro.com/sitemap.xml
