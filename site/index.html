@@ -455,10 +455,24 @@
         background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding:10px 18px;border-radius:999px;
         transition:opacity .2s,transform .2s;max-width:calc(100vw - 40px);text-align:center}
       .toast.show{opacity:1;transform:translate(-50%,0)}
-      footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:13.5px}
-      footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:26px}
-      footer h2{font-size:14.5px;color:var(--ink);margin:0 0 8px}
-      footer p{margin:0 0 8px}
+      footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:13.5px;line-height:1.65}
+      footer .cols{display:grid;grid-template-columns:1.5fr 1.2fr .9fr;gap:36px;align-items:start}
+      footer h2{font-size:14.5px;color:var(--ink);margin:0 0 10px}
+      footer p{margin:0 0 10px}
+      footer .foot-links{list-style:none;margin:0 0 10px;padding:0}
+      footer .foot-links li{margin:0 0 6px}
+      footer .foot-actions{display:flex;flex-direction:column;gap:10px}
+      footer .foot-actions .btn{flex:none;width:100%;box-sizing:border-box;padding:10px 14px;font-size:13.5px}
+      footer .badge-box{margin-top:30px;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:16px;
+        display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}
+      footer .badge-imgs{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+      footer .badge-imgs img{width:200px;max-width:100%;height:auto;display:block}
+      footer .badge-code{display:flex;flex-direction:column;gap:10px;min-width:0}
+      footer .badge-code code{display:block;background:var(--code-bg,#0a0b0e);color:var(--code-ink,#f2c9ae);border:1px solid var(--line);
+        border-radius:10px;padding:12px 14px;font-size:12px;line-height:1.55;word-break:break-all;white-space:pre-wrap}
+      footer .badge-code .btn{flex:none;align-self:flex-start;padding:8px 16px;font-size:13px}
+      .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+      .faq-grid details{margin:0}
       @media (prefers-reduced-motion:reduce){.bundle,.toast,.dots button{transition:none}html,.track{scroll-behavior:auto}}
       @media (max-width:960px){
         .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -474,7 +488,10 @@
         .cat-nav-head{flex-wrap:wrap;gap:4px 12px}
         .grid{grid-template-columns:minmax(0,1fr)}
         .head{padding-top:20px}
-        footer .cols{grid-template-columns:1fr}
+        footer .cols{grid-template-columns:1fr;gap:24px}
+        .faq-grid{grid-template-columns:1fr}
+        footer .badge-box{grid-template-columns:1fr;padding:18px}
+        footer .badge-imgs img{width:min(200px,100%)}
         .seg{flex:1}.seg button{flex:1}
         .bundle-card code{order:3;flex-basis:100%}
         .slide{padding:26px 22px 52px}
@@ -635,12 +652,14 @@
       <section class="faq" id="faq" aria-label="常见问题">
         <h2>常见问题</h2>
         <p>普通人最常问的几件事，一次说清。</p>
+        <div class="faq-grid">
         <details><summary>RustyStore 是什么？</summary><p>RustyStore 是普通人也能看懂的 Rust 软件精选目录，一共收录 210 款桌面应用和工具，其中 171 款免费、38 款含内购、1 款付费。按新品区、听歌看视频、文件管理器、日常效率、下载、系统工具、AI 专用、开发工具 8 类整理，每款都写清干什么用、为什么好、是否免费，并直达官方下载。</p></details>
         <details><summary>不懂编程，能用 Rust 软件吗？</summary><p>能。Rust 是这些软件背后的编程语言，你不用学。像文件管理器、下载器、任务管理器、播放器这类软件，下载安装后点开就能用，和普通 Windows 软件没有区别，只是通常更小、更快、更省内存。</p></details>
         <details><summary>为什么 Rust 软件通常又小又快？</summary><p>Rust 程序不用套一层浏览器、也不用带一个虚拟机，启动快、占用低，内存安全也更好，所以很多 Rust 桌面软件比同类 Electron 软件轻得多。具体快多少要看每款软件本身，本站会在介绍里说明，比较新的项目也会标注提醒。</p></details>
         <details><summary>Windows 必装软件，先装哪几款？</summary><p>先从日常最用得上的装起：文件管理器可以看 RustyFiles，下载器可以看 Mister Download Manager，任务管理器可以看 Argus，都是免费精选。再按需要去日常效率、听歌看视频分类里挑。不用一次装满，缺什么补什么。</p></details>
         <details><summary>怎么安装？需要自己编译吗？</summary><p>不用编译。能一键装的，点卡片上的复制，把 winget 命令粘贴到 Windows 终端回车就自动安装；其余的点卡片直达项目官方下载页。也可以把几款加入清单，一次生成装齐命令。</p></details>
         <details><summary>这些软件安全吗？本站托管安装包吗？</summary><p>本站不托管、不二次分发任何安装包，所有下载都直达项目官方页面或 winget 官方源。安装前仍建议核对发布者与官方链接；标「比较新」的项目功能可能还在补齐，重要用途先小范围试用。</p></details>
+        </div>
       </section>
 
       <footer>
@@ -652,13 +671,36 @@
           </div>
           <div>
             <h2>说明</h2>
-            <p><b>由玄智秘库 · AI Vault Pro 出品</b> · <a href="https://aivaultpro.com/zh/">玄智秘库主页</a> · <a href="https://aivaultpro.com/zh/agentdash">AgentDash 旧手机当摄像头</a> · <a href="https://aivaultpro.com/games">游戏</a></p>
+            <p><b>由玄智秘库 · AI Vault Pro 出品</b></p>
+            <ul class="foot-links">
+              <li><a href="https://aivaultpro.com/zh/">玄智秘库主页</a></li>
+              <li><a href="https://aivaultpro.com/zh/agentdash">AgentDash 旧手机当摄像头</a></li>
+              <li><a href="https://aivaultpro.com/games">游戏</a></li>
+            </ul>
             <p>本站为非官方精选目录，与 Rust 基金会及各应用作者无隶属关系；应用名称与商标归其各自所有者。</p>
             <p>联系我们 / 推荐应用：<a href="mailto:support@aivaultpro.com">support@aivaultpro.com</a></p>
-            <p><a class="btn" href="mailto:support@aivaultpro.com?subject=%E6%8E%A8%E8%8D%90%E4%B8%80%E6%AC%BE%20Rust%20%E5%BA%94%E7%94%A8%E8%BF%9B%20Rust%20Store&body=%E6%8E%A8%E8%8D%90%E4%B8%80%E6%AC%BE%20Rust%20%E5%BA%94%E7%94%A8%E8%BF%9B%20Rust%20Store%EF%BC%9A%0A%E5%90%8D%E7%A7%B0%EF%BC%9A%0A%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%EF%BC%9A%0A%E4%B8%80%E5%8F%A5%E8%AF%9D%E4%BB%8B%E7%BB%8D%EF%BC%9A%0A%E5%AE%89%E8%A3%85%E6%96%B9%E5%BC%8F%EF%BC%88winget%20%E5%91%BD%E4%BB%A4%20/%20%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD%EF%BC%89%EF%BC%9A" style="flex:none">邮件推荐新应用</a> <button class="btn" id="suggest" type="button" style="flex:none">复制「推荐新应用」模板</button> <a class="btn" href="https://buymeacoffee.com/rickl337" target="_blank" rel="noopener" style="flex:none">☕ 请我喝杯咖啡</a></p>
+          </div>
+          <div>
+            <h2>推荐与支持</h2>
+            <div class="foot-actions">
+              <a class="btn" href="mailto:support@aivaultpro.com?subject=%E6%8E%A8%E8%8D%90%E4%B8%80%E6%AC%BE%20Rust%20%E5%BA%94%E7%94%A8%E8%BF%9B%20RustyStore&body=%E6%8E%A8%E8%8D%90%E4%B8%80%E6%AC%BE%20Rust%20%E5%BA%94%E7%94%A8%E8%BF%9B%20RustyStore%EF%BC%9A%0A%E5%90%8D%E7%A7%B0%EF%BC%9A%0A%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%EF%BC%9A%0A%E4%B8%80%E5%8F%A5%E8%AF%9D%E4%BB%8B%E7%BB%8D%EF%BC%9A%0A%E5%AE%89%E8%A3%85%E6%96%B9%E5%BC%8F%EF%BC%88winget%20%E5%91%BD%E4%BB%A4%20/%20%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD%EF%BC%89%EF%BC%9A">邮件推荐新应用</a>
+              <button class="btn" id="suggest" type="button">复制「推荐新应用」模板</button>
+              <a class="btn" href="https://buymeacoffee.com/rickl337" target="_blank" rel="noopener">☕ 请我喝杯咖啡</a>
+            </div>
           </div>
         </div>
-      <p style="margin-top:14px">作者徽章：已收录应用可把徽章贴到 GitHub README<br><img src="/badge-listed.png" alt="Verified Rust" width="260" /> <img src="/badge-featured.png" alt="Featured Verified Rust" width="260" /><br><code>[![Verified Rust](https://rustystore.aivaultpro.com/badge-listed.png)](https://rustystore.aivaultpro.com/en/)</code></p></footer>
+        <div class="badge-box">
+          <div>
+            <h2>作者徽章</h2>
+            <p>已收录应用可把徽章贴到 GitHub README，点徽章回到本站。复制下面的代码贴进 README 即可。</p>
+            <div class="badge-imgs"><img src="/badge-listed.png?v=44" alt="Verified Rust" width="200" /><img src="/badge-featured.png?v=44" alt="Featured Verified Rust" width="200" /></div>
+          </div>
+          <div class="badge-code">
+            <code id="badgeCode">[![Verified Rust](https://rustystore.aivaultpro.com/badge-listed.png)](https://rustystore.aivaultpro.com/en/)</code>
+            <button class="btn" id="badgeCopy" type="button">复制徽章代码</button>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <div class="bundle" id="bundle">
@@ -4999,6 +5041,9 @@
       document.getElementById("suggest").addEventListener("click", function(){
         copyText("推荐一款 Rust 应用进 RustyStore：\n名称：\n官方链接：\n一句话介绍：\n安装方式（winget 命令 / 官网下载）：",
                  "推荐模板已复制");
+      });
+      document.getElementById("badgeCopy").addEventListener("click", function(){
+        copyText(document.getElementById("badgeCode").textContent, "徽章代码已复制");
       });
 
       /* remember manual language choice so auto-detect respects it */
