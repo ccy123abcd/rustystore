@@ -29,7 +29,7 @@
     <meta property="og:description" content="The best Rust desktop apps for everyone: small, fast, mostly free. Must-have Windows software, official downloads." />
     <meta property="og:url" content="https://rustystore.aivaultpro.com/en/" />
     <link rel="canonical" href="https://rustystore.aivaultpro.com/en/" />
-    <meta name="description" content="Best Rust desktop apps for everyone, no coding needed: best free Windows apps and must-have lightweight software, 220 curated picks with official downloads. By AI Vault Pro." />
+    <meta name="description" content="Best Rust desktop apps for everyone, no coding needed: best free Windows apps and must-have lightweight software, 230 curated picks with official downloads. By AI Vault Pro." />
     <link rel="alternate" type="text/plain" title="llms.txt" href="https://rustystore.aivaultpro.com/llms.txt" />
     <script type="application/ld+json">
 {
@@ -59,7 +59,7 @@
    "@id": "https://rustystore.aivaultpro.com/en/#webpage",
    "url": "https://rustystore.aivaultpro.com/en/",
    "name": "RustyStore - Best Rust Desktop Apps for Everyone",
-   "description": "Best Rust desktop apps for everyone: 220 curated picks, 181 free, must-have Windows software with official downloads. By AI Vault Pro.",
+   "description": "Best Rust desktop apps for everyone: 230 curated picks, 190 free, must-have Windows software with official downloads. By AI Vault Pro.",
    "inLanguage": "en",
    "isPartOf": {
     "@id": "https://rustystore.aivaultpro.com/#website"
@@ -123,7 +123,7 @@
      "name": "What is RustyStore?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "RustyStore is a curated catalog of Rust desktop apps that anyone can understand, no coding needed. It lists 220 apps and tools: 181 free, 38 with in-app purchases, and 1 paid. They are grouped into New Arrivals, Music & Video, File Managers, Everyday Tools, Downloads, System Tools, AI Tools, and Developer Tools, each explained in plain language with a link to the official download."
+      "text": "RustyStore is a curated catalog of Rust desktop apps that anyone can understand, no coding needed. It lists 230 apps and tools: 190 free, 39 with in-app purchases, and 1 paid. They are grouped into New Arrivals, Music & Video, File Managers, Everyday Tools, Downloads, System Tools, AI Tools, and Developer Tools, each explained in plain language with a link to the official download."
      }
     },
     {
@@ -653,7 +653,7 @@
         <h2>Frequently Asked Questions</h2>
         <p>The questions most people ask first, answered plainly.</p>
         <div class="faq-grid">
-        <details><summary>What is RustyStore?</summary><p>RustyStore is a curated catalog of Rust desktop apps that anyone can understand, no coding needed. It lists 220 apps and tools: 181 free, 38 with in-app purchases, and 1 paid. They are grouped into New Arrivals, Music & Video, File Managers, Everyday Tools, Downloads, System Tools, AI Tools, and Developer Tools, each explained in plain language with a link to the official download.</p></details>
+        <details><summary>What is RustyStore?</summary><p>RustyStore is a curated catalog of Rust desktop apps that anyone can understand, no coding needed. It lists 230 apps and tools: 190 free, 39 with in-app purchases, and 1 paid. They are grouped into New Arrivals, Music & Video, File Managers, Everyday Tools, Downloads, System Tools, AI Tools, and Developer Tools, each explained in plain language with a link to the official download.</p></details>
         <details><summary>I don't code. Can I still use Rust apps?</summary><p>Yes. Rust is just the programming language these apps are built with; you never have to learn it. File managers, downloaders, task managers and media players install and open like any normal Windows app, they just tend to be smaller, faster, and lighter on memory.</p></details>
         <details><summary>Why are Rust apps usually small and fast?</summary><p>Rust programs do not wrap a whole browser or carry a virtual machine, so they start quickly, use less memory, and are memory-safe by design. That is why many Rust desktop apps feel much lighter than similar Electron apps. How much faster varies by app, and this catalog notes it in each description and flags newer projects.</p></details>
         <details><summary>Which must-have Windows apps should I install first?</summary><p>Start with what you use every day: RustyFiles as a file manager, Mister Download Manager for downloads, and Argus as a task manager, all free featured picks. Then browse Everyday Tools and Music & Video for the rest. There is no need to install everything at once.</p></details>
@@ -729,6 +729,214 @@
 
       /* cmd = copyable one-command install; without cmd, use the official download. url is always the project official page. */
       var APPS = [
+        {
+                "name": "RustyWallpaper",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:30",
+                "hue": 280,
+                "mono": "RW",
+                "icon": "/icons/rustywallpaper.png",
+                "sub": "Live wallpaper engine for Windows",
+                "desc": "A live wallpaper engine for Windows: video, GIFs, web pages and Wallpaper Engine scenes behind your icons, plus 31 desktop widgets and per-display playlists. Replaces Wallpaper Engine. Pure Rust.",
+                "tags": [
+                        "Windows",
+                        "New"
+                ],
+                "url": "https://github.com/pham-noah/rustywallpaper",
+                "stars": 9,
+                "price": "free",
+                "priceNote": "Free, open source MIT",
+                "new": true
+        },
+        {
+                "name": "Bing Daily Wallpaper Library",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:29",
+                "hue": 200,
+                "mono": "Bing",
+                "icon": "/icons/bing-wallpaper.png",
+                "sub": "Bing daily wallpaper library (mixed stack)",
+                "desc": "Browse years of Bing daily wallpapers, save favorites, batch-download 4K originals and auto-change your desktop on a schedule. Replaces saving Bing wallpapers by hand. Mixed stack, labeled honestly: Rust + NSH, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "Linux",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://github.com/pandaligx/bing-wallpaper-lib",
+                "stars": 82,
+                "price": "free",
+                "priceNote": "Free, open source GPL-3.0",
+                "new": true
+        },
+        {
+                "name": "ZeroConverter",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:28",
+                "hue": 150,
+                "mono": "ZC",
+                "icon": "/icons/zeroconverter.svg",
+                "sub": "Rename to convert (Tauri mixed stack)",
+                "desc": "Rename photo.png to photo.webp in Explorer and it actually converts. Images, audio and video, all on your PC, no uploads. Replaces online converter sites. Mixed stack, labeled honestly: Tauri with a Rust backend and web frontend, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://zeroconverter.zerofoundry.dev",
+                "stars": 101,
+                "price": "free",
+                "priceNote": "Free, open source MIT",
+                "new": true
+        },
+        {
+                "name": "Lode",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:27",
+                "hue": 90,
+                "mono": "Lo",
+                "icon": "/icons/lode.png",
+                "sub": "Offline Markdown notes (Tauri mixed stack)",
+                "desc": "Offline Markdown notes: your notes are plain .md files in a folder, opens Obsidian vaults, every platform, no account. Replaces Obsidian and cloud note apps. Note: optional paid sync; the app itself is free. Mixed stack, labeled honestly: Tauri with a Rust backend and web frontend, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "Android",
+                        "iPhone",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://lodenotes.com",
+                "stars": 135,
+                "price": "iap",
+                "priceNote": "Free, open source AGPL-3.0 (in-app purchase: sync)",
+                "new": true
+        },
+        {
+                "name": "ProtonSearch",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:26",
+                "hue": 260,
+                "mono": "PS",
+                "icon": "/icons/protonsearch.png",
+                "sub": "Alt+Space full-text search (Tauri mixed stack)",
+                "desc": "Press Alt+Space and search files, apps, text inside documents and text inside screenshots — indexed locally, nothing uploaded. Replaces Windows Search plus Everything. Mixed stack, labeled honestly: Tauri with a Rust backend and web frontend, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://github.com/PranshulSoni/protonsearch",
+                "stars": 187,
+                "price": "free",
+                "priceNote": "Free, open source MIT",
+                "new": true
+        },
+        {
+                "name": "DWALL",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:25",
+                "hue": 40,
+                "mono": "DW",
+                "icon": "/icons/dwall.png",
+                "sub": "Wallpapers that follow the sun (mixed stack)",
+                "desc": "Wallpapers that follow the sun: frames switch by solar position, taking the system light/dark theme and lock screen with them, in about 2 MB. Replaces WinDynamicDesktop and Auto Dark Mode. Mixed stack, labeled honestly: Rust daemon plus a settings app, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://github.com/dwall-rs/dwall",
+                "stars": 200,
+                "price": "free",
+                "priceNote": "Free, open source AGPL-3.0",
+                "new": true
+        },
+        {
+                "name": "PC Aquarium",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:24",
+                "hue": 190,
+                "mono": "Aq",
+                "icon": "/icons/pc-aquarium.png",
+                "sub": "Every program is a fish",
+                "desc": "Every running program is a fish: memory is its size, CPU is its speed, network connections bubble up. Live wallpaper, screensaver or window. Replaces staring at Task Manager numbers. Pure Rust.",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "New"
+                ],
+                "url": "https://github.com/ahmtsahin/pc-aquarium",
+                "stars": 211,
+                "price": "free",
+                "priceNote": "Free, open source MIT",
+                "new": true
+        },
+        {
+                "name": "Capter",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:23",
+                "hue": 320,
+                "mono": "Ca",
+                "icon": "/icons/capter.png",
+                "sub": "Cross-platform screenshots with annotation",
+                "desc": "Cross-platform screenshots with annotation: fullscreen, window or crop, shapes, arrows, text and highlighter, one winget command to install. Replaces the built-in snipping tool. Pure Rust (iced).",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "New"
+                ],
+                "url": "https://github.com/decipher3114/Capter",
+                "stars": 236,
+                "price": "free",
+                "priceNote": "Free, open source Apache-2.0",
+                "new": true
+        },
+        {
+                "name": "Ropy",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:22",
+                "hue": 120,
+                "mono": "Ro",
+                "icon": "/icons/ropy.svg",
+                "sub": "Cross-platform clipboard history",
+                "desc": "Cross-platform clipboard history for text, images and file paths, searchable and pinnable, in a fast native UI. Replaces Ditto, Maccy and CopyQ. Pure Rust (GPUI).",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Linux",
+                        "New"
+                ],
+                "url": "https://github.com/weihyo/ropy",
+                "stars": 262,
+                "price": "free",
+                "priceNote": "Free, open source MIT",
+                "new": true
+        },
+        {
+                "name": "vPaste",
+                "cat": "latest",
+                "listedAt": "2026-12-26T06:21",
+                "hue": 230,
+                "mono": "vP",
+                "icon": "/icons/vpaste.png",
+                "sub": "Visual clipboard manager (mixed stack)",
+                "desc": "A visual clipboard manager: everything you copied — text, images, links, colors, files — as searchable cards, stored only on your device. Replaces built-in clipboard history. Mixed stack, labeled honestly: Tauri plus native panels, not pure Rust.",
+                "tags": [
+                        "Windows",
+                        "macOS",
+                        "Mixed stack",
+                        "New"
+                ],
+                "url": "https://vpaste.app",
+                "stars": 294,
+                "price": "free",
+                "priceNote": "Free, open source GPL-3.0",
+                "new": true
+        },
         {
                 "name": "Obscura",
                 "cat": "latest",
@@ -4995,7 +5203,7 @@
 
       var ALT_MAP = {
         "teamviewer":["rustdesk"], "anydesk":["rustdesk"], "远程桌面":["rustdesk"],
-        "notion":["affine","appflowy"], "obsidian":["affine","appflowy","koru"],
+        "notion":["affine","appflowy"], "obsidian":["affine","appflowy","koru","lode"],
         "spotify":["rustify","ncspot","spotify-player"], "vs code":["zed","lapce","rscode","winc"], "visual studio code":["zed","lapce","rscode","winc"], "vscode":["zed","lapce","rscode","winc"],
         "idm":["mister download manager","downloadcraft","prism download manager","fluxdown","hydra"], "internet download manager":["mister download manager","downloadcraft","prism download manager"],
         "photoshop":["photocraft","graphite","rapidraw","oculante"], "ps":["photocraft","graphite"],
@@ -5021,7 +5229,10 @@
         "headless chrome":["obscura"], "puppeteer":["obscura"], "playwright":["obscura"], "chromium":["obscura"],
         "git worktree":["worktrunk"], "worktree":["worktrunk"],
         "e2b":["openshell"], "sandbox":["openshell"], "沙箱":["openshell"],
-        "wokwi":["esp32sim"], "qemu":["esp32sim"], "esp32":["esp32sim"], "开发板":["esp32sim"]
+        "wokwi":["esp32sim"], "qemu":["esp32sim"], "esp32":["esp32sim"],
+        "wallpaper engine":["rustywallpaper","dwall"], "live wallpaper":["rustywallpaper","pc aquarium"], "bing wallpaper":["bing daily wallpaper library"],
+        "file converter":["zeroconverter"], "windynamicdesktop":["dwall"], "auto dark mode":["dwall"],
+        "snipaste":["capter"], "screenshot":["capter"], "ditto":["ropy","vpaste"], "maccy":["ropy"], "copyq":["ropy","vpaste"], "clipboard":["ropy","vpaste"], "开发板":["esp32sim"]
       };
       function altNames(q){
         q = q.toLowerCase().trim();
