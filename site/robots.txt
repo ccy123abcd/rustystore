@@ -25,4 +25,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://ruststore.aivaultpro.com/sitemap.xml
+Sitemap: https://rustystore.aivaultpro.com/sitemap.xml
