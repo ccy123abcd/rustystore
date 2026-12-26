@@ -1,0 +1,10 @@
+# Copy this file to data/apps/<your-app>.toml and open a pull request.
+name = "YourApp"                 # official name (English primary)
+repo = "https://github.com/you/yourapp"
+download = "https://github.com/you/yourapp/releases"  # official download only
+category = "everyday"            # music-video | files | everyday | downloads | system | ai | latest | dev
+price = "free"                   # free | iap | paid
+replaces = ["OldApp"]            # what people use today that this replaces (optional)
+desc_en = "One plain sentence: what it does and why it is good."
+desc_zh = "一句大白话：干什么的、为什么好。"
+icon = ""                        # official icon URL in your repo (optional)
