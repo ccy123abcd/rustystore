@@ -1,21 +1,21 @@
-# Rust Store
+# RustyStore
 
 **The best Rust apps for everyone. No coding needed.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![Live site](https://img.shields.io/badge/live-ruststore.aivaultpro.com-2f81f7?style=flat-square)](https://ruststore.aivaultpro.com/)
-[![Community](https://img.shields.io/badge/community-r%2FRustStore-ff4500?style=flat-square)](https://www.reddit.com/r/RustStore/)
+[![Live site](https://img.shields.io/badge/live-rustystore.aivaultpro.com-2f81f7?style=flat-square)](https://rustystore.aivaultpro.com/)
+[![Community](https://img.shields.io/badge/community-r%2FRustStore-ff4500?style=flat-square)](https://www.reddit.com/r/RustyStore/)
 
-![Rust Store](assets/rust-store.png)
+![RustyStore](assets/rustystore.png)
 
 210 curated Rust apps, 171 of them free, explained in plain Chinese and English. Every entry links to the official download only. This project hosts and redistributes no installers.
 
-**Live site:** https://ruststore.aivaultpro.com/ · **English:** https://ruststore.aivaultpro.com/en/ · **Community:** https://www.reddit.com/r/RustStore/
+**Live site:** https://rustystore.aivaultpro.com/ · **English:** https://rustystore.aivaultpro.com/en/ · **Community:** https://www.reddit.com/r/RustyStore/
 
-Made by one person. If Rust Store helps you find a good app, please consider supporting it: [☕ Buy me a coffee](https://buymeacoffee.com/rickl337)
+Made by one person. If RustyStore helps you find a good app, please consider supporting it: [☕ Buy me a coffee](https://buymeacoffee.com/rickl337)
 
 > [!IMPORTANT]
-> **Get Rust apps only from each app's official link on the live site.** Rust Store never mirrors, repacks, or re-hosts installers.
+> **Get Rust apps only from each app's official link on the live site.** RustyStore never mirrors, repacks, or re-hosts installers.
 
 | **Plain language** | **Official downloads only** | **Free first** |
 |---|---|---|
@@ -23,7 +23,7 @@ Made by one person. If Rust Store helps you find a good app, please consider sup
 
 ## Why
 
-Most Rust app lists are built for developers. Rust Store is built for everyone: what an app does, why it is good, whether it is free, and where to get it officially, in plain language, Chinese first, English in sync.
+Most Rust app lists are built for developers. RustyStore is built for everyone: what an app does, why it is good, whether it is free, and where to get it officially, in plain language, Chinese first, English in sync.
 
 ## Listing rules
 
@@ -34,7 +34,7 @@ Most Rust app lists are built for developers. Rust Store is built for everyone: 
 5. Chinese and English entries stay in sync.
 6. Paid promotion is labeled Sponsored. It buys exposure only, never Rust proof, never an Editor's Pick, never a changed verdict.
 
-Suggest an app: [support@aivaultpro.com](mailto:support@aivaultpro.com) or post in [r/RustStore](https://www.reddit.com/r/RustStore/) with your `Cargo.toml` or official Rust statement.
+Suggest an app: [support@aivaultpro.com](mailto:support@aivaultpro.com) or post in [r/RustyStore](https://www.reddit.com/r/RustyStore/) with your `Cargo.toml` or official Rust statement.
 
 ## Repository layout
 
@@ -54,13 +54,13 @@ python3 -m http.server -d site 8080
 
 ## Support
 
-Rust Store is free to browse and free to list. Support keeps the catalog, icons and verification work going:
+RustyStore is free to browse and free to list. Support keeps the catalog, icons and verification work going:
 
 [☕ Buy me a coffee](https://buymeacoffee.com/rickl337)
 
 ## Trademark
 
-"Rust Store", the domain, and the community are maintained by AI Vault Pro. The MIT license covers code and catalog text, not the brand. Rust is a trademark of the Rust Foundation; this project is not affiliated with or endorsed by the Rust Foundation.
+"RustyStore", the domain, and the community are maintained by AI Vault Pro. The MIT license covers code and catalog text, not the brand. Rust is a trademark of the Rust Foundation; this project is not affiliated with or endorsed by the Rust Foundation.
 
 ## License
 
