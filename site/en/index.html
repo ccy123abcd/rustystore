@@ -455,10 +455,24 @@
         background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding:10px 18px;border-radius:999px;
         transition:opacity .2s,transform .2s;max-width:calc(100vw - 40px);text-align:center}
       .toast.show{opacity:1;transform:translate(-50%,0)}
-      footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:13.5px}
-      footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:26px}
-      footer h2{font-size:14.5px;color:var(--ink);margin:0 0 8px}
-      footer p{margin:0 0 8px}
+      footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:13.5px;line-height:1.65}
+      footer .cols{display:grid;grid-template-columns:1.5fr 1.2fr .9fr;gap:36px;align-items:start}
+      footer h2{font-size:14.5px;color:var(--ink);margin:0 0 10px}
+      footer p{margin:0 0 10px}
+      footer .foot-links{list-style:none;margin:0 0 10px;padding:0}
+      footer .foot-links li{margin:0 0 6px}
+      footer .foot-actions{display:flex;flex-direction:column;gap:10px}
+      footer .foot-actions .btn{flex:none;width:100%;box-sizing:border-box;padding:10px 14px;font-size:13.5px}
+      footer .badge-box{margin-top:30px;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:16px;
+        display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}
+      footer .badge-imgs{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+      footer .badge-imgs img{width:200px;max-width:100%;height:auto;display:block}
+      footer .badge-code{display:flex;flex-direction:column;gap:10px;min-width:0}
+      footer .badge-code code{display:block;background:var(--code-bg,#0a0b0e);color:var(--code-ink,#f2c9ae);border:1px solid var(--line);
+        border-radius:10px;padding:12px 14px;font-size:12px;line-height:1.55;word-break:break-all;white-space:pre-wrap}
+      footer .badge-code .btn{flex:none;align-self:flex-start;padding:8px 16px;font-size:13px}
+      .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+      .faq-grid details{margin:0}
       @media (prefers-reduced-motion:reduce){.bundle,.toast,.dots button{transition:none}html,.track{scroll-behavior:auto}}
       @media (max-width:960px){
         .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -474,7 +488,10 @@
         .cat-nav-head{flex-wrap:wrap;gap:4px 12px}
         .grid{grid-template-columns:minmax(0,1fr)}
         .head{padding-top:20px}
-        footer .cols{grid-template-columns:1fr}
+        footer .cols{grid-template-columns:1fr;gap:24px}
+        .faq-grid{grid-template-columns:1fr}
+        footer .badge-box{grid-template-columns:1fr;padding:18px}
+        footer .badge-imgs img{width:min(200px,100%)}
         .seg{flex:1}.seg button{flex:1}
         .bundle-card code{order:3;flex-basis:100%}
         .slide{padding:26px 22px 52px}
@@ -635,12 +652,14 @@
       <section class="faq" id="faq" aria-label="Frequently Asked Questions">
         <h2>Frequently Asked Questions</h2>
         <p>The questions most people ask first, answered plainly.</p>
+        <div class="faq-grid">
         <details><summary>What is RustyStore?</summary><p>RustyStore is a curated catalog of Rust desktop apps that anyone can understand, no coding needed. It lists 210 apps and tools: 171 free, 38 with in-app purchases, and 1 paid. They are grouped into New Arrivals, Music & Video, File Managers, Everyday Tools, Downloads, System Tools, AI Tools, and Developer Tools, each explained in plain language with a link to the official download.</p></details>
         <details><summary>I don't code. Can I still use Rust apps?</summary><p>Yes. Rust is just the programming language these apps are built with; you never have to learn it. File managers, downloaders, task managers and media players install and open like any normal Windows app, they just tend to be smaller, faster, and lighter on memory.</p></details>
         <details><summary>Why are Rust apps usually small and fast?</summary><p>Rust programs do not wrap a whole browser or carry a virtual machine, so they start quickly, use less memory, and are memory-safe by design. That is why many Rust desktop apps feel much lighter than similar Electron apps. How much faster varies by app, and this catalog notes it in each description and flags newer projects.</p></details>
         <details><summary>Which must-have Windows apps should I install first?</summary><p>Start with what you use every day: RustyFiles as a file manager, Mister Download Manager for downloads, and Argus as a task manager, all free featured picks. Then browse Everyday Tools and Music & Video for the rest. There is no need to install everything at once.</p></details>
         <details><summary>How do I install them? Do I need to compile anything?</summary><p>No compiling. For one-command installs, copy the winget command from a card, paste it into Windows Terminal, and press Enter. Other apps link straight to their official download page. You can also add several apps to a list and generate one install-all command.</p></details>
         <details><summary>Are these apps safe? Does this site host installers?</summary><p>This site hosts and redistributes no installers. Every download goes to the project's official page or the official winget source. Still check the publisher and official link before installing, and try newer projects on small tasks first, since their features may still be catching up.</p></details>
+        </div>
       </section>
 
       <footer>
@@ -652,13 +671,36 @@
           </div>
           <div>
             <h2>Notes</h2>
-            <p><b>By AI Vault Pro.</b> · <a href="https://aivaultpro.com/">AI Vault Pro home</a> · <a href="https://aivaultpro.com/agentdash">AgentDash old phone as webcam</a> · <a href="https://aivaultpro.com/games">Games</a></p>
+            <p><b>By AI Vault Pro.</b></p>
+            <ul class="foot-links">
+              <li><a href="https://aivaultpro.com/">AI Vault Pro home</a></li>
+              <li><a href="https://aivaultpro.com/agentdash">AgentDash old phone as webcam</a></li>
+              <li><a href="https://aivaultpro.com/games">Games</a></li>
+            </ul>
             <p>This is an unofficial curated catalog, not affiliated with the Rust Foundation or any app author. App names and trademarks belong to their respective owners.</p>
             <p>Contact / app suggestions: <a href="mailto:support@aivaultpro.com">support@aivaultpro.com</a></p>
-            <p><a class="btn" href="mailto:support@aivaultpro.com?subject=Suggest%20a%20Rust%20app%20for%20Rust%20Store&body=Suggest%20a%20Rust%20app%20for%20Rust%20Store%3A%0AName%3A%0AOfficial%20link%3A%0AOne-line%20intro%3A%0AInstall%20method%20%28winget%20command%20/%20official%20download%29%3A" style="flex:none">Email an app suggestion</a> <button class="btn" id="suggest" type="button" style="flex:none">Copy the "suggest an app" template</button> <a class="btn" href="https://buymeacoffee.com/rickl337" target="_blank" rel="noopener" style="flex:none">☕ Buy me a coffee</a></p>
+          </div>
+          <div>
+            <h2>Suggest &amp; support</h2>
+            <div class="foot-actions">
+              <a class="btn" href="mailto:support@aivaultpro.com?subject=Suggest%20a%20Rust%20app%20for%20RustyStore&body=Suggest%20a%20Rust%20app%20for%20RustyStore%3A%0AName%3A%0AOfficial%20link%3A%0AOne-line%20intro%3A%0AInstall%20method%20%28winget%20command%20/%20official%20download%29%3A">Email an app suggestion</a>
+              <button class="btn" id="suggest" type="button">Copy the "suggest an app" template</button>
+              <a class="btn" href="https://buymeacoffee.com/rickl337" target="_blank" rel="noopener">☕ Buy me a coffee</a>
+            </div>
           </div>
         </div>
-      <p style="margin-top:14px">Author badge: listed apps can add this to their GitHub README<br><img src="/badge-listed.png" alt="Verified Rust" width="260" /> <img src="/badge-featured.png" alt="Featured Verified Rust" width="260" /><br><code>[![Verified Rust](https://rustystore.aivaultpro.com/badge-listed.png)](https://rustystore.aivaultpro.com/en/)</code></p></footer>
+        <div class="badge-box">
+          <div>
+            <h2>Author badge</h2>
+            <p>Listed apps can add this badge to their GitHub README; it links back here. Copy the code below into your README.</p>
+            <div class="badge-imgs"><img src="/badge-listed.png?v=44" alt="Verified Rust" width="200" /><img src="/badge-featured.png?v=44" alt="Featured Verified Rust" width="200" /></div>
+          </div>
+          <div class="badge-code">
+            <code id="badgeCode">[![Verified Rust](https://rustystore.aivaultpro.com/badge-listed.png)](https://rustystore.aivaultpro.com/en/)</code>
+            <button class="btn" id="badgeCopy" type="button">Copy badge code</button>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <div class="bundle" id="bundle">
@@ -4999,6 +5041,9 @@
       document.getElementById("suggest").addEventListener("click", function(){
         copyText("Suggest a Rust app for RustyStore:\nName:\nOfficial link:\nOne-line intro:\nInstall method (winget command / official download):",
                  "Suggestion template copied");
+      });
+      document.getElementById("badgeCopy").addEventListener("click", function(){
+        copyText(document.getElementById("badgeCode").textContent, "Badge code copied");
       });
 
       /* remember manual language choice so auto-detect respects it */
