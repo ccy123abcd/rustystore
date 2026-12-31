@@ -8,7 +8,7 @@
 
 ![RustyStore](assets/rustystore.png)
 
-250 curated Rust apps, 209 of them free, explained in plain Chinese and English. Every entry links to the official download only. This project hosts and redistributes no installers.
+350 curated Rust apps, 309 of them free, explained in plain Chinese and English. Every entry links to the official download only. This project hosts and redistributes no installers.
 
 **Live site:** https://rustystore.aivaultpro.com/ · **English:** https://rustystore.aivaultpro.com/en/ · **Community:** https://www.reddit.com/r/RustyStore/
 
